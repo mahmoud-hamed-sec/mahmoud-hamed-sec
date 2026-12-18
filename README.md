@@ -4,7 +4,7 @@
 
 **SOC Analyst • Incident Response • Cybersecurity Instructor**
 
-📍 Cairo, Egypt · 🎓 Menoufia University (BSc Computers & Information, 2027) · 📧 mahmoud.hamed.elsayed91@gmail.com
+📍 Cairo, Egypt · 🎓 Menoufia University (BSc Computers & Information, 2027) · 📧 mahmoud.hamed.elsayed91@gmail.com · 📱 01102298223
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-hamed22)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mahmoudhamed)
@@ -38,23 +38,23 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 | **Incident Response** | `VirusTotal` · `URLScan` · `Any.Run` · `IOC Analysis` · `Sigma` |
 | **Digital Forensics** | `Autopsy` · `Volatility` · `NetworkMiner` · `Wireshark` · `FTK Imager` |
 | **Red / Blue / Purple** | `Kali Linux` · `Nmap` · `Nessus` · `Metasploit` · `Snort` · `YARA` · `MITRE ATT&CK` |
-| **Infrastructure** | `Windows Server` · `Active Directory` · `DNS/DHCP/GPO` · `Linux Hardening` · `Docker` |
+| **Infrastructure** | `Windows Server` · `Active Directory` · `DNS/DHCP/GPO` · `Linux Hardening` · `Docker` · `GNS3` · `FortiGate` |
 | **Scripting** | `Python` · `Bash` · `PowerShell` · `KQL` |
 
 ---
 
 ## 📌 Featured Projects (from LinkedIn)
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | `GNS3` · `FortiGate` · `FortiOS 7.6` · `SD-WAN` · `VPN` · `HA` |
-| 🔗 **Windows Server Graduation Project** | Secure, centralized & highly available Windows Server infrastructure for Alrowad Pharmaceuticals: AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | `Windows Server 2022` · `Active Directory` · `GPO` · `DNS/DHCP` · `IIS` · `NLB` · `Failover Clustering` |
-| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | `Sigma` · `KQL` · `Wazuh` · `VirusTotal` · `Any.Run` |
-| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red (Kali/Nmap/Metasploit) vs Blue (Wireshark/Snort/YARA/Autopsy) + purple debrief | `Kali` · `Metasploit` · `Snort` · `YARA` · `Autopsy` · `MITRE ATT&CK` |
-| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring, threat detection, and alert analysis across Windows/Linux | `Wazuh` · `Docker` · `Linux` · `Windows` · `Sigma Rules` |
-| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Curated write-ups: TryHackMe (Top 8%), FDC CTF (26th), CyberDefenders forensics | `Volatility` · `Autopsy` · `Wireshark` · `NetworkMiner` |
-| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics | `KQL` · `Sigma` · `SPL` · `MITRE ATT&CK` |
-| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, Networking (EN/AR) | `Markdown` · `PowerPoint` · `Bash` · `Python` |
+| Project | Description | Tech Stack | Link |
+|---------|-------------|------------|------|
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | `GNS3` · `FortiGate` · `FortiOS 7.6` · `SD-WAN` · `VPN` · `HA` | [View on LinkedIn](#) |
+| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | `Windows Server 2022` · `Active Directory` · `GPO` · `DNS/DHCP` · `IIS` · `NLB` · `Failover Clustering` | [View on LinkedIn](#) |
+| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | `Sigma` · `KQL` · `Wazuh` · `VirusTotal` · `Any.Run` | [GitHub](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) |
+| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red (Kali/Nmap/Metasploit) vs Blue (Wireshark/Snort/YARA/Autopsy) + purple debrief | `Kali` · `Metasploit` · `Snort` · `YARA` · `Autopsy` · `MITRE ATT&CK` | [GitHub](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) |
+| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring, threat detection, and alert analysis across Windows/Linux | `Wazuh` · `Docker` · `Linux` · `Windows` · `Sigma Rules` | [GitHub](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) |
+| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Curated write-ups: TryHackMe (Top 8%), FDC CTF (26th), CyberDefenders forensics | `Volatility` · `Autopsy` · `Wireshark` · `NetworkMiner` | [GitHub](https://github.com/mahmoud-hamed-sec/ctf-writeups) |
+| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics | `KQL` · `Sigma` · `SPL` · `MITRE ATT&CK` | [GitHub](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) |
+| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, Networking (EN/AR) | `Markdown` · `PowerPoint` · `Bash` · `Python` | [GitHub](https://github.com/mahmoud-hamed-sec/security-training-materials) |
 
 ---
 
