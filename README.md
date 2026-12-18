@@ -7,10 +7,10 @@
 📍 Cairo, Egypt · 🎓 Menoufia University (BSc Computers & Information, 2027) · 📧 mahmoud.hamed.elsayed91@gmail.com · 📱 01102298223
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-hamed22)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mahmoudhamed)
-[![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mahmoud-hamed/badges/credly)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Mahmoud_Hamed)
+[![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mahmoud-hamed22)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.hamed.elsayed91@gmail.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%208%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%208%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Mahmoudx22)
 
 </div>
 
@@ -43,15 +43,15 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ---
 
-## 📌 Featured Projects (from LinkedIn)
+## 📌 Featured Projects
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [View on LinkedIn](#) |
-| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [View on LinkedIn](#) |
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [View on LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/) |
+| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [View on LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/) |
 | 🔗 **Phishing Incident Response Playbook** | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_project-decumentation-activity-7401637097348026368-4UE2) |
 | 🔗 **Cyberattack Simulation (DFIR)** | Red/Blue Team simulation — DFIR case study at Orange Digital Center / AMIT | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_amit-orangedigitalcenter-dfir-activity-7264755698754891777-V0OR) |
-| 🔗 **TryHackMe (CTF)** | Top 8% globally — CTF challenges and walkthroughs | [TryHackMe Profile](https://tryhackme.com/p/scorpion) |
+| 🔗 **TryHackMe (CTF)** | Top 8% globally — CTF challenges and walkthroughs | [TryHackMe Profile](https://tryhackme.com/p/Mahmoudx22) |
 | 🔗 **CyberDefenders** | Digital forensics challenges and labs | [CyberDefenders Profile](https://cyberdefenders.org/p/Mahmoud_Hamed) |
 | 🔗 **Wazuh SIEM Home Lab** | Wazuh SIEM lab for log monitoring, threat detection & alert analysis | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_cybersecurity-wazuh-siem-activity-7379873266275885056-nGf1) |
 | 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [GitHub Repo](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) |
@@ -63,7 +63,7 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ---
 
-## 📜 Certifications (with proof links)
+## 📜 Certifications & Badges
 
 ### 🏢 NetRiders Academy
 - ✅ **SOC Fundamentals (Sec450)** — [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_cybersecurity-soc-blueteam-activity-7433033352024125441-Z4ln)
@@ -75,7 +75,7 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ### 🎓 Cisco Networking Academy
 - ✅ **Junior Cybersecurity Analyst** — [Credly Badge](https://www.credly.com/badges/c4f1f687-1a79-48f1-8fa4-710c458dfa10/public_url)
-- ✅ **CyberOps Associate Certification** — See LinkedIn profile
+- ✅ **CyberOps Associate Certification**
 
 ### 🏛️ DEPI (Digital Egypt Pioneers Initiative)
 - ✅ **Business English R3**
@@ -106,15 +106,14 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 - ✅ **Cyber Talants** — Cybersecurity certificate
 - ✅ **Cyber Ops** — Specialized certificate
 
+🏅 **All Credly Badges:** [mahmoud-hamed22](https://www.credly.com/users/mahmoud-hamed22)
+
 ---
 
 ## 📝 Writing & Articles
 
-📰 **Medium** — [@mahmoudhamed](https://medium.com/@mahmoudhamed)  
+📰 **Medium** — [@Mahmoud_Hamed](https://medium.com/@Mahmoud_Hamed)  
 Technical write-ups, CTF walkthroughs, cybersecurity tutorials, and career insights.
-
-🏅 **Credly Badges** — [mahmoud-hamed](https://www.credly.com/users/mahmoud-hamed/badges/credly)  
-Verified digital credentials for all certifications.
 
 ---
 
