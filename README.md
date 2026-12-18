@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-hamed22)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Mahmoud_Hamed)
 [![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mahmoud-hamed22)
+[![CyberDefenders](https://img.shields.io/badge/CyberDefenders-000000?style=for-the-badge&logo=cyberdefenders&logoColor=white)](https://cyberdefenders.org/p/Mahmoud_Hamed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.hamed.elsayed91@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%208%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Mahmoudx22)
 
@@ -43,12 +44,12 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ---
 
-## 📌 Featured Projects
+## 📌 Featured Projects (from LinkedIn)
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [GitHub Repo](https://github.com/mahmoud-hamed-sec/fortinet-graduation-project) |
-| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [GitHub Repo](https://github.com/mahmoud-hamed-sec/windows-server-graduation-project) |
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [View on LinkedIn](https://www.linkedin.com/posts/mahmoud-hamed22_fortinet-fortigate-cybersecurity-ugcPost-7522293212355448832-v3wt/) |
+| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [View on LinkedIn](https://www.linkedin.com/posts/mahmoud-hamed22_windowsserver-systemadministration-itinfrastructure-share-7503742058499645440-oz4i/) |
 | 🔗 **Phishing Incident Response Playbook** | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_project-decumentation-activity-7401637097348026368-4UE2) |
 | 🔗 **Cyberattack Simulation (DFIR)** | Red/Blue Team simulation — DFIR case study at Orange Digital Center / AMIT | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_amit-orangedigitalcenter-dfir-activity-7264755698754891777-V0OR) |
 | 🔗 **TryHackMe (CTF)** | Top 8% globally — CTF challenges and walkthroughs | [TryHackMe Profile](https://tryhackme.com/p/Mahmoudx22) |
