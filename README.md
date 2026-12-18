@@ -47,8 +47,8 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 | Project | Description | Link |
 |---------|-------------|------|
-| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [View on LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/) |
-| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [View on LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/) |
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [GitHub Repo](https://github.com/mahmoud-hamed-sec/fortinet-graduation-project) |
+| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [GitHub Repo](https://github.com/mahmoud-hamed-sec/windows-server-graduation-project) |
 | 🔗 **Phishing Incident Response Playbook** | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_project-decumentation-activity-7401637097348026368-4UE2) |
 | 🔗 **Cyberattack Simulation (DFIR)** | Red/Blue Team simulation — DFIR case study at Orange Digital Center / AMIT | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_amit-orangedigitalcenter-dfir-activity-7264755698754891777-V0OR) |
 | 🔗 **TryHackMe (CTF)** | Top 8% globally — CTF challenges and walkthroughs | [TryHackMe Profile](https://tryhackme.com/p/Mahmoudx22) |
