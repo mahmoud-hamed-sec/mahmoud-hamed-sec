@@ -56,15 +56,49 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ## 📜 Certifications
 
-- ✅ **Cisco CyberOps Associate** — NTI / Cisco Networking Academy
-- ✅ **Junior Cybersecurity Analyst Career Path** — Cisco Networking Academy
-- ✅ **SOC Fundamentals (SEC450)** — NetRiders Academy
-- ✅ **Digital Forensics Fundamentals** — NetRiders Academy
-- ✅ **Pre Security & Introduction to Cyber Security** — TryHackMe
-- ✅ **Cybersecurity for Beginners** — ITI (Mahara Tech)
-- ✅ **Linux 101** — TCM Security
-- 📖 **Security+ / Network+ / Linux+** — CompTIA (Self-paced, in progress)
-- ✅ **Career Development Bootcamp** — Career planning & personal branding
+### 🏢 Cisco Networking Academy / NetRiders Academy
+- ✅ **Junior Cybersecurity Analyst Career Path**
+- ✅ **Cybersecurity Essentials**
+- ✅ **Cyber Threat Management**
+- ✅ **Endpoint Security**
+- ✅ **Introduction to Cybersecurity**
+- ✅ **Networking Basics**
+- ✅ **Networking Devices & Initial Configuration**
+- ✅ **SOC Fundamentals (SEC450)**
+- ✅ **Digital Forensics Fundamentals**
+
+### 🎓 Coursera
+- ✅ **Incident Response & DFIR**
+
+### 🏰 Fortinet
+- ✅ **NSE 4 Certified in FortiOS (FortiOS 7.6)** ⭐
+- ✅ **FortiOS 7.6 Administrator**
+
+### 🏛️ DEPI (Digital Egypt Pioneers Initiative)
+- ✅ **Business English R3**
+- ✅ **Leadership Certificate**
+
+### 🟠 Orange Digital Center (ODC)
+- ✅ **Cybersecurity & SOC Analyst Trainee** — Splunk/QRadar, Red/Blue Team Simulations
+
+### 🏫 IEEE
+- ✅ **IEEE Certificate 50** — Cybersecurity training & community leadership
+
+### 🛡️ Windows Server / Infrastructure
+- ✅ **Windows Server Administration** — Active Directory, DNS, DHCP, Group Policy (NTI)
+
+### 📖 In Progress (Self-paced)
+- 📖 **CompTIA Security+**
+- 📖 **CompTIA Network+**
+- 📖 **CompTIA Linux+**
+
+### 🏆 Other Achievements
+- ✅ **Career Development Bootcamp** — Career planning, personal branding, job readiness
+- ✅ **TCM Security Linux 101**
+- ✅ **TryHackMe: Pre Security & Introduction to Cyber Security** (Top 8% globally)
+- ✅ **ITI (Mahara Tech): Cybersecurity for Beginners**
+- ✅ **Cyber Talants** — Cybersecurity certificate
+- ✅ **Cyber Ops** — Specialized certificate
 
 ---
 
