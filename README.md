@@ -7,6 +7,8 @@
 📍 Cairo, Egypt · 🎓 Menoufia University (BSc Computers & Information, 2027) · 📧 mahmoud.hamed.elsayed91@gmail.com
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-hamed22)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mahmoudhamed)
+[![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/mahmoud-hamed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.hamed.elsayed91@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%208%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com)
 
@@ -41,16 +43,18 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ---
 
-## 📌 Pinned Projects
+## 📌 Featured Projects (from LinkedIn)
 
-| Project | Description |
-|---------|-------------|
-| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting. |
-| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red (Kali/Nmap/Metasploit) vs Blue (Wireshark/Snort/YARA/Autopsy) + purple debrief. |
-| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring, threat detection, and alert analysis across Windows/Linux. |
-| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Curated write-ups: TryHackMe (Top 8%), FDC CTF (26th), CyberDefenders forensics challenges. |
-| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics. |
-| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, and Networking Fundamentals (EN/AR). |
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | `GNS3` · `FortiGate` · `FortiOS 7.6` · `SD-WAN` · `VPN` · `HA` |
+| 🔗 **Windows Server Graduation Project** | Secure, centralized & highly available Windows Server infrastructure for Alrowad Pharmaceuticals: AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | `Windows Server 2022` · `Active Directory` · `GPO` · `DNS/DHCP` · `IIS` · `NLB` · `Failover Clustering` |
+| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | `Sigma` · `KQL` · `Wazuh` · `VirusTotal` · `Any.Run` |
+| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red (Kali/Nmap/Metasploit) vs Blue (Wireshark/Snort/YARA/Autopsy) + purple debrief | `Kali` · `Metasploit` · `Snort` · `YARA` · `Autopsy` · `MITRE ATT&CK` |
+| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring, threat detection, and alert analysis across Windows/Linux | `Wazuh` · `Docker` · `Linux` · `Windows` · `Sigma Rules` |
+| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Curated write-ups: TryHackMe (Top 8%), FDC CTF (26th), CyberDefenders forensics | `Volatility` · `Autopsy` · `Wireshark` · `NetworkMiner` |
+| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics | `KQL` · `Sigma` · `SPL` · `MITRE ATT&CK` |
+| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, Networking (EN/AR) | `Markdown` · `PowerPoint` · `Bash` · `Python` |
 
 ---
 
@@ -99,6 +103,16 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 - ✅ **ITI (Mahara Tech): Cybersecurity for Beginners**
 - ✅ **Cyber Talants** — Cybersecurity certificate
 - ✅ **Cyber Ops** — Specialized certificate
+
+---
+
+## 📝 Writing & Articles
+
+📰 **Medium** — [@mahmoudhamed](https://medium.com/@mahmoudhamed)  
+Technical write-ups, CTF walkthroughs, cybersecurity tutorials, and career insights.
+
+🏅 **Credly Badges** — [mahmoud-hamed](https://credly.com/users/mahmoud-hamed)  
+Verified digital credentials for all certifications.
 
 ---
 
