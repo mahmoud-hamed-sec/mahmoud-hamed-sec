@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-hamed22)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mahmoudhamed)
-[![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/mahmoud-hamed)
+[![Credly](https://img.shields.io/badge/Credly-FF6C00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/mahmoud-hamed/badges/credly)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoud.hamed.elsayed91@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%208%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com)
 
@@ -45,38 +45,37 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 
 ## 📌 Featured Projects (from LinkedIn)
 
-| Project | Description | Tech Stack | Link |
-|---------|-------------|------------|------|
-| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | `GNS3` · `FortiGate` · `FortiOS 7.6` · `SD-WAN` · `VPN` · `HA` | [View on LinkedIn](#) |
-| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | `Windows Server 2022` · `Active Directory` · `GPO` · `DNS/DHCP` · `IIS` · `NLB` · `Failover Clustering` | [View on LinkedIn](#) |
-| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | `Sigma` · `KQL` · `Wazuh` · `VirusTotal` · `Any.Run` | [GitHub](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) |
-| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red (Kali/Nmap/Metasploit) vs Blue (Wireshark/Snort/YARA/Autopsy) + purple debrief | `Kali` · `Metasploit` · `Snort` · `YARA` · `Autopsy` · `MITRE ATT&CK` | [GitHub](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) |
-| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring, threat detection, and alert analysis across Windows/Linux | `Wazuh` · `Docker` · `Linux` · `Windows` · `Sigma Rules` | [GitHub](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) |
-| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Curated write-ups: TryHackMe (Top 8%), FDC CTF (26th), CyberDefenders forensics | `Volatility` · `Autopsy` · `Wireshark` · `NetworkMiner` | [GitHub](https://github.com/mahmoud-hamed-sec/ctf-writeups) |
-| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics | `KQL` · `Sigma` · `SPL` · `MITRE ATT&CK` | [GitHub](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) |
-| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, Networking (EN/AR) | `Markdown` · `PowerPoint` · `Bash` · `Python` | [GitHub](https://github.com/mahmoud-hamed-sec/security-training-materials) |
+| Project | Description | Link |
+|---------|-------------|------|
+| 🔗 **Fortinet Graduation Project** | Multi-site enterprise network simulation using GNS3: designed & implemented a real-world company with multiple branches & central HQ, FortiGate, SD-WAN, VPN, HA | [View on LinkedIn](#) |
+| 🔗 **Windows Server Graduation Project** | "Designing a Secure, Centralized & Highly Available Windows Server Infrastructure for Alrowad Pharmaceuticals" — enterprise infrastructure using AD, GPO, DNS, DHCP, IIS, NLB, Failover Clustering | [View on LinkedIn](#) |
+| 🔗 **Phishing Incident Response Playbook** | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_project-decumentation-activity-7401637097348026368-4UE2) |
+| 🔗 **Cyberattack Simulation (DFIR)** | Red/Blue Team simulation — DFIR case study at Orange Digital Center / AMIT | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_amit-orangedigitalcenter-dfir-activity-7264755698754891777-V0OR) |
+| 🔗 **TryHackMe (CTF)** | Top 8% globally — CTF challenges and walkthroughs | [TryHackMe Profile](https://tryhackme.com/p/scorpion) |
+| 🔗 **CyberDefenders** | Digital forensics challenges and labs | [CyberDefenders Profile](https://cyberdefenders.org/p/Mahmoud_Hamed) |
+| 🔗 **Wazuh SIEM Home Lab** | Wazuh SIEM lab for log monitoring, threat detection & alert analysis | [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_cybersecurity-wazuh-siem-activity-7379873266275885056-nGf1) |
+| 🔗 [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Structured phishing IR playbook: detection → IOC enrichment → containment → reporting | [GitHub Repo](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) |
+| 🔗 [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Full attack simulation: Red vs Blue vs Purple team + MITRE ATT&CK mapping | [GitHub Repo](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) |
+| 🔗 [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Wazuh SIEM lab for log monitoring & threat detection across Windows/Linux | [GitHub Repo](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) |
+| 🔗 [ctf-writeups](https://github.com/mahmoud-hamed-sec/ctf-writeups) | CTF write-ups: TryHackMe (Top 8%), FDC CTF, CyberDefenders forensics | [GitHub Repo](https://github.com/mahmoud-hamed-sec/ctf-writeups) |
+| 🔗 [threat-hunting-queries](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) | KQL/Sigma/SPL detection queries mapped to MITRE ATT&CK tactics | [GitHub Repo](https://github.com/mahmoud-hamed-sec/threat-hunting-queries) |
+| 🔗 [security-training-materials](https://github.com/mahmoud-hamed-sec/security-training-materials) | Course slides, labs & assessments for Security+, CyberOps, Networking (EN/AR) | [GitHub Repo](https://github.com/mahmoud-hamed-sec/security-training-materials) |
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications (with proof links)
 
-### 🏢 Cisco Networking Academy / NetRiders Academy
-- ✅ **Junior Cybersecurity Analyst Career Path**
-- ✅ **Cybersecurity Essentials**
-- ✅ **Cyber Threat Management**
-- ✅ **Endpoint Security**
-- ✅ **Introduction to Cybersecurity**
-- ✅ **Networking Basics**
-- ✅ **Networking Devices & Initial Configuration**
-- ✅ **SOC Fundamentals (SEC450)**
-- ✅ **Digital Forensics Fundamentals**
-
-### 🎓 Coursera
-- ✅ **Incident Response & DFIR**
+### 🏢 NetRiders Academy
+- ✅ **SOC Fundamentals (Sec450)** — [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_cybersecurity-soc-blueteam-activity-7433033352024125441-Z4ln)
+- ✅ **Digital Forensics Fundamentals** — [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_%D8%A7%D9%84%D8%AD%D9%85%D8%AF-%D9%84%D9%84%D9%87-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%AC%D8%AF%D8%A7-%D8%A5%D9%86%D9%8A-%D8%A3%D8%B4%D8%A7%D8%B1%D9%83-%D9%85%D8%B9%D8%A7%D9%83%D9%85-%D8%A5%D9%86%D9%8A-activity-7453862964530696193-FBT3)
 
 ### 🏰 Fortinet
 - ✅ **NSE 4 Certified in FortiOS (FortiOS 7.6)** ⭐
 - ✅ **FortiOS 7.6 Administrator**
+
+### 🎓 Cisco Networking Academy
+- ✅ **Junior Cybersecurity Analyst** — [Credly Badge](https://www.credly.com/badges/c4f1f687-1a79-48f1-8fa4-710c458dfa10/public_url)
+- ✅ **CyberOps Associate Certification** — See LinkedIn profile
 
 ### 🏛️ DEPI (Digital Egypt Pioneers Initiative)
 - ✅ **Business English R3**
@@ -91,6 +90,10 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 ### 🛡️ Windows Server / Infrastructure
 - ✅ **Windows Server Administration** — Active Directory, DNS, DHCP, Group Policy (NTI)
 
+### 🎯 TryHackMe
+- ✅ **Introduction to Cyber Security** — [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_tryhackme-cybersecurity-ethicalhacking-activity-7275859254551449600-w0dG)
+- ✅ **Pre Security** — [LinkedIn Post](https://www.linkedin.com/posts/mahmoud-hamed22_tryhackme-cybersecurity-ethicalhacking-activity-7275859254551449600-w0dG)
+
 ### 📖 In Progress (Self-paced)
 - 📖 **CompTIA Security+**
 - 📖 **CompTIA Network+**
@@ -99,7 +102,6 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 ### 🏆 Other Achievements
 - ✅ **Career Development Bootcamp** — Career planning, personal branding, job readiness
 - ✅ **TCM Security Linux 101**
-- ✅ **TryHackMe: Pre Security & Introduction to Cyber Security** (Top 8% globally)
 - ✅ **ITI (Mahara Tech): Cybersecurity for Beginners**
 - ✅ **Cyber Talants** — Cybersecurity certificate
 - ✅ **Cyber Ops** — Specialized certificate
@@ -111,7 +113,7 @@ Fourth-year **Cybersecurity** student focused on **SOC Operations**, **Defensive
 📰 **Medium** — [@mahmoudhamed](https://medium.com/@mahmoudhamed)  
 Technical write-ups, CTF walkthroughs, cybersecurity tutorials, and career insights.
 
-🏅 **Credly Badges** — [mahmoud-hamed](https://credly.com/users/mahmoud-hamed)  
+🏅 **Credly Badges** — [mahmoud-hamed](https://www.credly.com/users/mahmoud-hamed/badges/credly)  
 Verified digital credentials for all certifications.
 
 ---
