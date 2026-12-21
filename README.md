@@ -167,3 +167,33 @@ Technical write-ups, CTF walkthroughs, cybersecurity tutorials, and career insig
 
 
 </div>
+
+---
+
+## 🚀 All Public Projects
+
+### 🌐 Portfolio & Connect
+
+- 🌐 **Portfolio:** https://mahmoud-hamed-sec.github.io/cybersecurity-portfolio/
+- 💼 **LinkedIn:** [mahmoud-hamed22](https://linkedin.com/in/mahmoud-hamed22)
+- 🐙 **GitHub:** [mahmoud-hamed-sec](https://github.com/mahmoud-hamed-sec)
+
+### 🛡️ Cybersecurity Projects
+
+| Project | Description |
+|---------|-------------|
+| [cybersecurity-portfolio](https://github.com/mahmoud-hamed-sec/cybersecurity-portfolio) | Professional cybersecurity portfolio website showcasing SOC, incident response, and security projects — live at https://mahmoud-hamed-sec.github.io/cybersecurity-portfolio/ |
+| [DEPI__Scorpions](https://github.com/mahmoud-hamed-sec/DEPI__Scorpions) | DEPI graduation project integrating an AI-powered phishing detection model with Wazuh SIEM to enhance email threat detection |
+| [fortinet-graduation-project](https://github.com/mahmoud-hamed-sec/fortinet-graduation-project) | Enterprise network security design using Fortinet technologies (FortiGate, FortiManager, FortiAnalyzer) |
+| [phishing-ir-playbook](https://github.com/mahmoud-hamed-sec/phishing-ir-playbook) | Incident response playbook for phishing attacks — triage, containment, eradication, and lessons learned |
+| [windows-server-graduation-project](https://github.com/mahmoud-hamed-sec/windows-server-graduation-project) | Windows Server infrastructure project covering Active Directory, GPO, DNS, DHCP, and server hardening |
+| 🆕 [cryptography-video-series](https://github.com/mahmoud-hamed-sec/cryptography-video-series) | Cryptography Explained — a 9-video educational series in Arabic simplifying cryptography concepts, algorithms, and real-world applications |
+| [wazuh-siem-home-lab](https://github.com/mahmoud-hamed-sec/wazuh-siem-home-lab) | Home lab SIEM deployment with Wazuh — log collection, detection rules, and alert triage |
+| [red-blue-team-simulation](https://github.com/mahmoud-hamed-sec/red-blue-team-simulation) | Red vs blue team simulation exercises — attack scenarios, detection, and defensive response |
+
+### 💻 Other Projects
+
+| Project | Description |
+|---------|-------------|
+| 🆕 [image-processing-studio-pro](https://github.com/mahmoud-hamed-sec/image-processing-studio-pro) | Image Processing Studio Pro — desktop image processing application built with Python (PyQt5, OpenCV, NumPy) |
+| 🆕 [ai-resume-screening-automation](https://github.com/mahmoud-hamed-sec/ai-resume-screening-automation) | AI automation project (n8n + multimodal LLMs) that downloads candidate resumes, evaluates them with a customizable prompt, and routes candidates automatically |
