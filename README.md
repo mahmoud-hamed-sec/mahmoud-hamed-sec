@@ -6,6 +6,10 @@
 
 **SOC Analyst • Incident Response • Cybersecurity Instructor**
 
+### 🌐 Portfolio: [https://mahmoud-hamed-sec.github.io/cybersecurity-portfolio/](https://mahmoud-hamed-sec.github.io/cybersecurity-portfolio/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoud-hamed-sec.github.io/cybersecurity-portfolio/)
+
 
 📍 Cairo, Egypt · 🎓 Menoufia University (BSc Computers & Information, 2027) · 📧 mahmoud.hamed.elsayed91@gmail.com · 📱 01102298223
 
